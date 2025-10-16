@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Venda de Ingressos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Venda de Ingressos</h1>
+        <form id="form-venda">
+            <select id="sessao" required><option value="">Selecione a Sessão</option></select>
+            <input type="text" id="cliente" placeholder="Nome do Cliente" required>
+            <input type="text" id="cpf" placeholder="CPF do Cliente" required>
+            <input type="text" id="assento" placeholder="Assento (ex: F8)" required>
+            <select id="pagamento" required>
+                <option value="">Forma de Pagamento</option>
+                <option value="Cartao">Cartão</option>
+                <option value="Pix">Pix</option>
+                <option value="Dinheiro">Dinheiro</option>
+            </select>
+            <button type="submit">Confirmar Venda</button>
+        </form>
+    </div>
+    <script type="module" src="scripts/vendas.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

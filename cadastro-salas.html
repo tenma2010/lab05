@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Salas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Salas</h1>
+        <form id="form-sala">
+            <input type="text" id="nome" placeholder="Nome da Sala (ex: Sala 1)" required>
+            <input type="number" id="capacidade" placeholder="Capacidade" required>
+            <select id="tipo" required>
+                <option value="">Selecione o Tipo</option>
+                <option value="2D">2D</option>
+                <option value="3D">3D</option>
+                <option value="IMAX">IMAX</option>
+            </select>
+            <button type="submit">Salvar Sala</button>
+        </form>
+    </div>
+    <script type="module" src="scripts/salas.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

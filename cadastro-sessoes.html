@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Sessões</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Sessões</h1>
+        <form id="form-sessao">
+            <select id="filme" required><option value="">Selecione um Filme</option></select>
+            <select id="sala" required><option value="">Selecione uma Sala</option></select>
+            <input type="datetime-local" id="dataHora" required>
+            <input type="number" id="preco" step="0.50" placeholder="Preço do Ingresso" required>
+            <select id="idioma" required>
+                <option value="">Selecione o Idioma</option>
+                <option value="Dublado">Dublado</option>
+                <option value="Legendado">Legendado</option>
+            </select>
+            <select id="formato" required>
+                <option value="">Selecione o Formato</option>
+                <option value="2D">2D</option>
+                <option value="3D">3D</option>
+            </select>
+            <button type="submit">Salvar Sessão</button>
+        </form>
+    </div>
+    <script type="module" src="scripts/sessoes.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

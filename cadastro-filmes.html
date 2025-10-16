@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastro de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Cadastro de Filmes</h1>
+        <form id="form-filme">
+            <input type="text" id="titulo" placeholder="Título do Filme" required>
+            <textarea id="descricao" placeholder="Descrição" required></textarea>
+            <select id="genero" required>
+                <option value="">Selecione o Gênero</option>
+                <option value="Acao">Ação</option>
+                <option value="Comedia">Comédia</option>
+                <option value="Drama">Drama</option>
+                <option value="Ficcao">Ficção Científica</option>
+                <option value="Terror">Terror</option>
+            </select>
+            <select id="classificacao" required>
+                <option value="">Selecione a Classificação</option>
+                <option value="Livre">Livre</option>
+                <option value="10">10 anos</option>
+                <option value="12">12 anos</option>
+                <option value="14">14 anos</option>
+                <option value="16">16 anos</option>
+                <option value="18">18 anos</option>
+            </select>
+            <input type="number" id="duracao" placeholder="Duração (minutos)" required>
+            <input type="date" id="dataEstreia" required>
+            <button type="submit">Salvar Filme</button>
+        </form>
+    </div>
+    <script type="module" src="scripts/filmes.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
